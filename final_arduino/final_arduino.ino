@@ -107,14 +107,16 @@ void updateChord(const bool bits[16]) {
 }
 
 void playChord() {
-  int now[4] = {one, three, five, seven};
+  int now[4] = {one, three, five, seven}; //put notes into array
 
+  //see if chord has changed
   bool changed = false;
   for (int i = 0; i < 4; i++) {
     if (now[i] != played[i]) changed = true;
   }
   if (!changed) return;
 
+  //if it's changed, send to MIDI!
   for (int i = 0; i < 4; i++) {
     if (played[i] >= 0) MIDI.sendNoteOff(played[i], 0, channel);
   }

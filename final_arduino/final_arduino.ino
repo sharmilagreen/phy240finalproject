@@ -1,4 +1,5 @@
 //MIDI stuff
+//I created most of these comments at the end of the project, so very sorry that they are kind of bad. I am trying to get better about organizing my code. Hopefully with my report you can still understand it!
 
 #include <MIDI.h>
 
